@@ -25,8 +25,10 @@ function setLang(lang) {
     const v = t(el.dataset.i18nAlt);
     if (v) el.alt = v;
   });
-  const title = t('page.title');
-  if (title) document.title = title;
+  // tab title follows the page: package name on package pages, nav label elsewhere
+  const pkg = document.body.dataset.package;
+  const pageName = t(pkg ? 'service.' + pkg : 'nav.' + document.body.dataset.page);
+  if (pageName) document.title = 'smolmeiji · ' + pageName;
 
   document.querySelectorAll('.lang-btn').forEach(b =>
     b.classList.toggle('active', b.dataset.lang === lang));

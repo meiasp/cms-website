@@ -1,7 +1,5 @@
 const translations = {
   en: {
-    'page.title': 'smolmeiji · icon profile',
-
     'nav.home': 'home',
     'nav.commission': 'commission info',
     'nav.tos': 'term of service',
@@ -18,8 +16,10 @@ const translations = {
     'service.character': 'character art',
     'service.illustration': 'illustration',
     'service.motion': 'motion design',
+    'service.emote' : 'emote',
 
     'price.starting': 'starting price',
+    'request.comm' : 'request commission',
 
     'usage.personal': 'personal',
     'usage.branding': 'branding',
@@ -105,8 +105,6 @@ const translations = {
   },
 
   th: {
-    'page.title': 'smolmeiji · icon profile',
-
     'nav.home': 'หน้าแรก',
     'nav.commission': 'รายละเอียดคอมมิชชั่น',
     'nav.tos': 'ข้อกำหนด',
@@ -123,8 +121,10 @@ const translations = {
     'service.character': 'คาแรคเตอร์',
     'service.illustration': 'ภาพประกอบ',
     'service.motion': 'ภาพเคลื่อนไหว',
+    'service.emote' : 'อีโมท',
 
     'price.starting': 'ราคาเริ่มต้น',
+    'request.comm' : 'จองคอมมิชชั่น',
 
     'usage.personal': 'ใช้ส่วนตัว',
     'usage.branding': 'ใช้ประกอบแบรนด์',
