@@ -1,7 +1,5 @@
 const translations = {
   en: {
-    'page.title': 'smolmeiji · icon profile',
-
     'nav.home': 'home',
     'nav.commission': 'commission info',
     'nav.tos': 'term of service',
@@ -18,8 +16,10 @@ const translations = {
     'service.character': 'character art',
     'service.illustration': 'illustration',
     'service.motion': 'motion design',
+    'service.emote' : 'emote',
 
     'price.starting': 'starting price',
+    'request.comm' : 'request commission',
 
     'usage.personal': 'personal',
     'usage.branding': 'branding',
@@ -102,11 +102,10 @@ const translations = {
     'tos.adopt.ownership.point12': 'the character and original artwork may not be used for NFTs or cryptocurrency projects, AI training or dataset generation, tracing, or direct copying of my original artwork.',
 
     'commission.queue': 'commission queue',
+    'carousel.viewfull': 'click to view full image',
   },
 
   th: {
-    'page.title': 'smolmeiji · icon profile',
-
     'nav.home': 'หน้าแรก',
     'nav.commission': 'รายละเอียดคอมมิชชั่น',
     'nav.tos': 'ข้อกำหนด',
@@ -123,8 +122,10 @@ const translations = {
     'service.character': 'คาแรคเตอร์',
     'service.illustration': 'ภาพประกอบ',
     'service.motion': 'ภาพเคลื่อนไหว',
+    'service.emote' : 'อีโมท',
 
     'price.starting': 'ราคาเริ่มต้น',
+    'request.comm' : 'จองคอมมิชชั่น',
 
     'usage.personal': 'ใช้ส่วนตัว',
     'usage.branding': 'ใช้ประกอบแบรนด์',
@@ -209,5 +210,6 @@ const translations = {
     'tos.adopt.ownership.point12': 'ห้ามนำคาแรกเตอร์หรือผลงานต้นฉบับไปใช้กับ NFT หรือโปรเจกต์ Cryptocurrency การฝึก AI หรือสร้างชุดข้อมูล การวาดทับ (Tracing) หรือการคัดลอกผลงานต้นฉบับของฉันโดยตรง',
 
     'commission.queue': 'คิวงานคอมมิชชั่น',
+    'carousel.viewfull': 'กดเพื่อดูรูปเต็ม',
   },
 };

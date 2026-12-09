@@ -27,10 +27,14 @@ body{
   color:var(--ink-700);
   background:linear-gradient(180deg, var(--wood-100) 0%, var(--blue-300) 100%);
   min-height:100vh;
+  min-height:100dvh;
   width: 100%;
   max-width: 100%;
   overflow-x: hidden;
   animation:pageIn 1.5s ease both;
+  /* sticky footer: main stretches to fill the screen, footer sits at the bottom */
+  display:flex;
+  flex-direction:column;
 }
 
 body.leaving{opacity:0;transition:opacity .25s ease;}
@@ -96,6 +100,17 @@ nav::-webkit-scrollbar{display:none;}
 }
 
 main{max-width:1180px;margin:0 auto;padding:36px 24px 0;}
+main{
+  flex:1 0 auto;
+  width:100%;
+  display:flex;
+  flex-direction:column;
+}
+/* stretchy spacer above the footer: at least 100px, grows on short pages */
+main::after{content:"";flex:1 0 100px;order:1;}
+main > .site-footer{order:2;margin-top:0;}
+/* old layout let this margin merge into the footer gap; keep the gap at 100px */
+main > :nth-last-child(2){margin-bottom:0;}
 
 .ribbon-row{display:flex;justify-content:center;margin:20px 0 44px;}
 .ribbon{
@@ -584,3 +599,27 @@ html,body{max-width:100%;overflow-x:hidden;}
 
 /* 1. balls: fixed = ไม่ขยายความกว้างของหน้า */
 .ball{position:fixed;pointer-events:none;}
+
+/* hover badge on carousel images: "กดเพื่อดูรูปเต็ม" — follows the mouse */
+.view-hint{
+  position:fixed;
+  left:0;top:0;
+  z-index:50;
+  pointer-events:none;
+  background:var(--blue-600);
+  color:var(--white);
+  font-size:14px;
+  font-weight:700;
+  line-height:1;
+  white-space:nowrap;
+  padding:8px 14px;
+  border-radius:999px;
+  box-shadow:var(--shadow-nav);
+  opacity:0;
+  transform:translate(14px,18px) scale(.9);
+  transition:opacity .15s ease, transform .15s ease;
+}
+.view-hint.show{
+  opacity:1;
+  transform:translate(14px,18px) scale(1);
+}
