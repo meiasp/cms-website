@@ -102,6 +102,7 @@ const translations = {
     'tos.adopt.ownership.point12': 'the character and original artwork may not be used for NFTs or cryptocurrency projects, AI training or dataset generation, tracing, or direct copying of my original artwork.',
 
     'commission.queue': 'commission queue',
+    'carousel.viewfull': 'click to view full image',
   },
 
   th: {
@@ -209,5 +210,6 @@ const translations = {
     'tos.adopt.ownership.point12': 'ห้ามนำคาแรกเตอร์หรือผลงานต้นฉบับไปใช้กับ NFT หรือโปรเจกต์ Cryptocurrency การฝึก AI หรือสร้างชุดข้อมูล การวาดทับ (Tracing) หรือการคัดลอกผลงานต้นฉบับของฉันโดยตรง',
 
     'commission.queue': 'คิวงานคอมมิชชั่น',
+    'carousel.viewfull': 'กดเพื่อดูรูปเต็ม',
   },
 };

@@ -235,9 +235,34 @@ function initLightbox() {
   };
 
   items.forEach(img => {
-    img.parentElement.style.cursor = 'zoom-in';
-    img.addEventListener('click', () => open(img));
+    img.parentElement.style.cursor = 'none';
+    img.addEventListener('click', () => { hideHint(); open(img); });
   });
+
+  // pill badge that follows the mouse: "กดเพื่อดูรูปเต็ม" (mouse only, not touch)
+  const hint = document.createElement('div');
+  hint.className = 'view-hint';
+  hint.setAttribute('aria-hidden', 'true');
+  document.body.appendChild(hint);
+  const hideHint = () => hint.classList.remove('show');
+
+  if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    const move = e => {
+      hint.style.left = e.clientX + 'px';
+      hint.style.top = e.clientY + 'px';
+    };
+    items.forEach(img => {
+      const item = img.parentElement;
+      item.addEventListener('pointerenter', e => {
+        const lang = document.documentElement.lang;
+        hint.textContent = (translations[lang] || translations.en)['carousel.viewfull'];
+        move(e);
+        hint.classList.add('show');
+      });
+      item.addEventListener('pointermove', move);
+      item.addEventListener('pointerleave', hideHint);
+    });
+  }
 
   box.addEventListener('click', e => {
     if (e.target !== big) close();   // กดพื้นหลังหรือปุ่ม × เพื่อปิด
